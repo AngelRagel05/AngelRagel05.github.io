@@ -31,6 +31,18 @@
       "title": "Experiencia",
       "items": [
         {
+          "company": "Elkio Studio",
+          "role": "Full Stack Developer",
+          "date": "Noviembre 2026 – Actualidad",
+          "location": "Madrid · Remoto",
+          "responsibilities": [
+            "Participo en el desarrollo de <strong>UsTwo</strong>, una aplicación web con Laravel, React e Inertia.js para organizar contenido en espacios compartidos.",
+            "Desarrollo funcionalidades de lecturas, sitios y deseos, con gestión de fichas, valoraciones e integración de catálogos externos.",
+            "Organizo componentes reutilizables y mejoro los flujos de interacción, los avisos y las confirmaciones de la interfaz.",
+            "Trabajo en pruebas automatizadas, integración continua y despliegue con <strong>PHPUnit y GitHub Actions</strong>, incluyendo medidas de protección de datos."
+          ]
+        },
+        {
           "company": "Everlasting Art",
           "role": "Full Stack Developer",
           "date": "Febrero 2026 – Junio 2026",
@@ -163,6 +175,29 @@
       "viewProject": "Ver proyecto"
     },
     "items": {
+      "ustwo": {
+        "category": "Proyecto Full Stack · En desarrollo",
+        "title": "UsTwo",
+        "shortDescription": "Aplicación web de Elkio para organizar colecciones, experiencias y recuerdos en espacios compartidos, desarrollada con Laravel, React e Inertia.js.",
+        "overview": "UsTwo es una aplicación web en desarrollo dentro de Elkio. Organiza películas, series, lecturas, sitios y deseos en estanterías compartidas, con cuentas, invitaciones y permisos de acceso. La aplicación requiere autenticación para acceder al contenido personal; su código está disponible en GitHub.",
+        "organizationLink": "Ver Elkio en GitHub",
+        "contributionTitle": "Mi contribución",
+        "contributions": [
+          "Desarrollé funcionalidades Full Stack para lecturas, sitios visitados y deseos, incluyendo altas, consultas, edición y eliminación.",
+          "Integré la búsqueda de lecturas mediante catálogos externos y trabajé en la gestión de metadatos y valoraciones.",
+          "Reorganicé el frontend mediante componentes compartidos y responsabilidades separadas para layouts, colecciones y movimiento de cajones.",
+          "Unifiqué avisos y confirmaciones para acciones sobre colecciones, estanterías e invitaciones.",
+          "Configuré el flujo de CI/CD y trabajé en pruebas y medidas de protección de la base de datos en producción."
+        ],
+        "technicalDecisions": [
+          "Laravel, React e Inertia.js para conectar la lógica de servidor con la interfaz.",
+          "CSS Modules y componentes compartidos para organizar los estilos y reducir duplicaciones.",
+          "SQLite para el entorno local y PostgreSQL para el entorno de despliegue.",
+          "Leaflet para los mapas interactivos de sitios.",
+          "PHPUnit y GitHub Actions para las comprobaciones automatizadas del proyecto.",
+          "Especificaciones y decisiones documentadas para delimitar los cambios y sus criterios de aceptación."
+        ]
+      },
       "mikiwi": {
         "category": "Proyecto destacado",
         "title": "MiKiWi",

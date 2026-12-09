@@ -31,6 +31,18 @@
       "title": "Experience",
       "items": [
         {
+          "company": "Elkio Studio",
+          "role": "Full Stack Developer",
+          "date": "November 2026 – Present",
+          "location": "Madrid · Remote",
+          "responsibilities": [
+            "Contribute to <strong>UsTwo</strong>, a Laravel, React and Inertia.js web application for organising content in shared spaces.",
+            "Develop features for books, places and wish lists, including record management, ratings and external catalogue integrations.",
+            "Organise reusable components and improve interaction flows, notifications and confirmations in the interface.",
+            "Work on automated tests, continuous integration and deployment with <strong>PHPUnit and GitHub Actions</strong>, including data protection safeguards."
+          ]
+        },
+        {
           "company": "Everlasting Art",
           "role": "Full Stack Developer",
           "date": "February 2026 – June 2026",
@@ -163,6 +175,29 @@
       "viewProject": "View project"
     },
     "items": {
+      "ustwo": {
+        "category": "Full Stack Project · In Development",
+        "title": "UsTwo",
+        "shortDescription": "An Elkio web application for organising collections, experiences and memories in shared spaces, built with Laravel, React and Inertia.js.",
+        "overview": "UsTwo is a web application under development at Elkio. It organises films, series, books, places and wish lists into shared shelves, with accounts, invitations and access permissions. Authentication protects personal content, while the source code is available on GitHub.",
+        "organizationLink": "View Elkio on GitHub",
+        "contributionTitle": "My Contribution",
+        "contributions": [
+          "Developed full-stack features for books, visited places and wish lists, including creation, browsing, editing and deletion.",
+          "Integrated book searches through external catalogues and worked on metadata and ratings.",
+          "Reorganised the frontend with shared components and separate responsibilities for layouts, collections and drawer movement.",
+          "Unified notifications and confirmations for actions on collections, shelves and invitations.",
+          "Configured the CI/CD workflow and contributed tests and safeguards for the production database."
+        ],
+        "technicalDecisions": [
+          "Laravel, React and Inertia.js to connect server-side logic with the interface.",
+          "CSS Modules and shared components to organise styles and reduce duplication.",
+          "SQLite for local development and PostgreSQL for deployment.",
+          "Leaflet for interactive place maps.",
+          "PHPUnit and GitHub Actions for automated project checks.",
+          "Documented specifications and decisions to define change scope and acceptance criteria."
+        ]
+      },
       "mikiwi": {
         "category": "Featured Project",
         "title": "MiKiWi",

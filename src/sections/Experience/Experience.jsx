@@ -33,7 +33,9 @@ function Experience() {
 
                 <div className={styles.meta}>
                   <p className={styles.metaItem}>{experience.date}</p>
-                  <p className={styles.metaItem}>{experience.location}</p>
+                  {experience.location && (
+                    <p className={styles.metaItem}>{experience.location}</p>
+                  )}
                 </div>
               </header>
 

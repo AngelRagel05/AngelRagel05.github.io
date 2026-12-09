@@ -14,6 +14,68 @@ const projectVisibility = {
 
 export const projects = [
   {
+    id: 'ustwo',
+    slug: 'ustwo',
+    order: 1.5,
+    featured: false,
+    showOnHome: true,
+    status: projectStatus.inDevelopment,
+    visibility: projectVisibility.public,
+    category: {
+      id: 'full-stack-application',
+      labelKey: 'projects.items.ustwo.category',
+    },
+    media: {
+      mainImage: null,
+      thumbnail: null,
+      gallery: [],
+      video: null,
+    },
+    technologies: [
+      { id: 'laravel', name: 'Laravel' },
+      { id: 'react', name: 'React' },
+      { id: 'inertia-js', name: 'Inertia.js' },
+      { id: 'postgresql', name: 'PostgreSQL' },
+      { id: 'sqlite', name: 'SQLite' },
+      { id: 'leaflet', name: 'Leaflet' },
+      { id: 'phpunit', name: 'PHPUnit' },
+      { id: 'github-actions', name: 'GitHub Actions' },
+    ],
+    links: [
+      {
+        id: 'repository',
+        url: 'https://github.com/elkio-studio/UsTwo',
+        labelKey: 'pages.projectDetail.links.repository',
+        variant: 'primary',
+        external: true,
+      },
+      {
+        id: 'organization',
+        url: 'https://github.com/elkio-studio',
+        labelKey: 'projects.items.ustwo.organizationLink',
+        variant: 'secondary',
+        external: true,
+      },
+    ],
+    i18n: {
+      titleKey: 'projects.items.ustwo.title',
+      shortDescriptionKey: 'projects.items.ustwo.shortDescription',
+      overviewKey: 'projects.items.ustwo.overview',
+    },
+    detailSections: [
+      {
+        id: 'contribution',
+        titleKey: 'projects.items.ustwo.contributionTitle',
+        itemsKey: 'projects.items.ustwo.contributions',
+      },
+      {
+        id: 'technical-decisions',
+        titleKey: 'pages.projectDetail.sections.technicalDecisions',
+        itemsKey: 'projects.items.ustwo.technicalDecisions',
+      },
+    ],
+  },
+  {
     id: 'mikiwi',
     slug: 'mikiwi',
     order: 1,

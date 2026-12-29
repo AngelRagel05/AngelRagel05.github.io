@@ -224,20 +224,12 @@ Reglas:
 
 ## 12. Git Y Flujo De Ramas
 
-Flujo principal:
-
-```text
-feature/*
-  -> develop
-  -> main
-```
+Se trabaja directamente en `main`: cada cambio se sube con commit y push sin pedir confirmación.
 
 Reglas:
 
-- `develop` es la rama de integración.
-- `main` representa producción y despliegue.
+- `main` representa producción y despliegue: un push publica la web.
 - No modificar workflows de GitHub Actions salvo que la tarea lo requiera.
-- No realizar commits automáticamente salvo petición expresa.
 - Cuando el usuario pida un mensaje de commit:
   - revisar primero los cambios pendientes
   - proponer mensajes en español

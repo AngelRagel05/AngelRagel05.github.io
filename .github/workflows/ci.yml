@@ -4,12 +4,10 @@ on:
   # Valida los cambios integrados directamente en ramas principales de trabajo.
   push:
     branches:
-      - develop
       - main
-  # Valida las propuestas antes de fusionarlas en develop o main.
+  # Valida las propuestas antes de fusionarlas en main.
   pull_request:
     branches:
-      - develop
       - main
 
 jobs:

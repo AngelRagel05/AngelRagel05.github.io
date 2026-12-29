@@ -232,12 +232,12 @@ Reglas:
 - No modificar workflows de GitHub Actions salvo que la tarea lo requiera.
 - Cuando el usuario pida un mensaje de commit:
   - revisar primero los cambios pendientes
-  - proponer mensajes en español
+  - proponer mensajes en inglés
   - resumir cada commit en un máximo de dos líneas
   - dividir cambios independientes en commits coherentes
   - indicar qué archivos corresponden a cada commit
   - no mezclar cambios no relacionados
-- Los mensajes de commit deben estar siempre en español.
+- Los mensajes de commit deben estar siempre en inglés.
 
 ## 13. Documentación
 
